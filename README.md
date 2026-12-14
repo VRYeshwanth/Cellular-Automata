@@ -2,7 +2,7 @@
 
 A cellular automata simulation playground built from scratch using Python, NumPy and Pygame. The project explores how simple rules governing individual cells can give rise to complex and emergent patterns.
 
-The current implementation features Conway's Game of Life.
+The current implementation features Conway's Game of Life with interactive simulation controls and real-time statistics.
 
 ## Conway's Game of Life
 
@@ -19,6 +19,8 @@ All cells are updated simultaneously at each generation.
 
 ## Current Features
 
+### Simulation
+
 - NumPy-based two-dimensional cellular grid.
 - Randomized initial cell population.
 - Real-time visualization using Pygame.
@@ -27,6 +29,34 @@ All cells are updated simultaneously at each generation.
 - Independent rendering and simulation frequencies.
 - Automatic simulation at 10 generations per second.
 - Configurable window dimensions and cell size through source constants.
+
+### Interactive Controls
+
+- Pause and resume automatic simulation.
+- Toggle individual cells using the mouse.
+- Advance the simulation one generation at a time.
+- Clear the entire grid.
+- Randomize the cell population.
+- Restrict manual grid modifications to the paused state.
+
+### Simulation Statistics
+
+- Current simulation status (Running or Paused).
+- Generation counter.
+- Living cell population counter.
+- Real-time statistics displayed in the application window title.
+
+## Controls
+
+| Input | Action |
+| --- | --- |
+| Space | Pause or resume the simulation |
+| Left Mouse Button | Toggle individual cells |
+| N | Advance one generation |
+| C | Clear the grid |
+| R | Randomize the grid |
+
+The simulation starts in a paused state. Cell editing, single-generation stepping, clearing and randomization are available only while the simulation is paused.
 
 ## Tech Stack
 
@@ -54,3 +84,11 @@ Run the simulation:
 ```bash
 python main.py
 ```
+
+## Version History
+
+| Version | Description |
+| --- | --- |
+| v0.1.0 | Initial implementation of Conway's Game of Life with automatic generation updates. |
+| v0.2.0 | Interactive simulation controls and real-time simulation statistics. |
+
