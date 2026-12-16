@@ -12,17 +12,14 @@ def drawGrid(grid, screen):
             else:
                 pygame.draw.rect(screen, "black", rect, 0)
 
+            pygame.draw.rect(screen, (40, 40, 40), rect, width=1)
+
 
 def changeCellColor(grid, pos):
     xpos, ypos = pos
 
     x = xpos // BLOCK_SIZE
     y = ypos // BLOCK_SIZE
-
-    if grid[x][y] == 1:
-        print(f"Cell block (x = {x}, y = {y}) changed to black")
-    else:
-        print(f"Cell block (x = {x}, y = {y}) changed to white")
 
     grid[x][y] ^= 1
 
