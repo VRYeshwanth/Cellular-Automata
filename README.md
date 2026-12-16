@@ -2,7 +2,7 @@
 
 A cellular automata simulation playground built from scratch using Python, NumPy and Pygame. The project explores how simple rules governing individual cells can give rise to complex and emergent patterns.
 
-The current implementation features Conway's Game of Life with interactive simulation controls and real-time statistics.
+The project implements Conway's Game of Life with an interactive interface, simulation controls and real-time statistics.
 
 ## Conway's Game of Life
 
@@ -17,12 +17,19 @@ The state of each cell in the next generation is determined by four rules:
 
 All cells are updated simultaneously at each generation.
 
-## Current Features
+## Features
+
+### User Interface
+
+- Dedicated home screen with a Start Simulation button.
+- Navigation between the home screen and simulation screen.
+- Empty grid initialization for each new simulation.
+- Visible grid lines for easier cell identification and editing.
+- Automatic simulation pausing when returning to the home screen.
 
 ### Simulation
 
 - NumPy-based two-dimensional cellular grid.
-- Randomized initial cell population.
 - Real-time visualization using Pygame.
 - Finite boundary handling.
 - Simultaneous generation updates.
@@ -37,6 +44,7 @@ All cells are updated simultaneously at each generation.
 - Advance the simulation one generation at a time.
 - Clear the entire grid.
 - Randomize the cell population.
+- Return to the home screen.
 - Restrict manual grid modifications to the paused state.
 
 ### Simulation Statistics
@@ -55,8 +63,11 @@ All cells are updated simultaneously at each generation.
 | N | Advance one generation |
 | C | Clear the grid |
 | R | Randomize the grid |
+| Esc | Return to the home screen |
 
-The simulation starts in a paused state. Cell editing, single-generation stepping, clearing and randomization are available only while the simulation is paused.
+The application launches on the home screen. Selecting Start Simulation opens an empty grid in a paused state.
+
+Cell editing, single-generation stepping, clearing and randomization are available only while the simulation is paused.
 
 ## Tech Stack
 
@@ -79,7 +90,7 @@ Install the required dependencies:
 pip install -r requirements.txt
 ```
 
-Run the simulation:
+Run the application:
 
 ```bash
 python main.py
@@ -91,4 +102,10 @@ python main.py
 | --- | --- |
 | v0.1.0 | Initial implementation of Conway's Game of Life with automatic generation updates. |
 | v0.2.0 | Interactive simulation controls and real-time simulation statistics. |
+| v1.0.0 | First stable release featuring a dedicated home screen, visible grid lines, empty grid initialization and screen navigation. |
 
+## Project Status
+
+**Completed — v1.0.0**
+
+The project has achieved its intended scope of building an interactive implementation of Conway's Game of Life from scratch while exploring cellular automata, Pygame and event-driven programming.
